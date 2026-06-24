@@ -156,6 +156,13 @@ res_9_b64_ntop(unsigned char const *src, size_t srclength, char *target,
 	return compat_b64_ntop(src, srclength, target, targsize);
 }
 
+int
+__b64_ntop(unsigned char const *src, size_t srclength, char *target,
+    size_t targsize)
+{
+	return compat_b64_ntop(src, srclength, target, targsize);
+}
+
 static int
 set_fd_flags(int fd, int flags)
 {
